@@ -56,7 +56,7 @@ import { pieces } from '../data/writing';
             <h2 class="w-title">{p.title}</h2>
             <p class="w-logline">{p.logline}</p>
             <p class="w-audience">{p.audience}</p>
-            {p.synopsis.split('\n\n').map((para) => <p class="w-para">{para}</p>)}
+            {p.synopsis.split('\n\n').map((para) => <p class="w-para">{para.split('*').map((seg, k) => (k % 2 ? <em>{seg}</em> : seg))}</p>)}
           </div>
         </div>
       </div>
