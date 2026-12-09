@@ -9,8 +9,7 @@ export const hook = "Hi, I'm Kaylee — I make things that feel like a story.";
 // Two short paragraphs. Personality first, credentials later.
 // Wrap words in <em>…</em> to give them the handwritten emphasis font.
 export const blurb: string[] = [
-  "I'm a Brooklyn-based storyteller trained at NYU's Tisch School of the Arts, drawn to character-driven narratives and with an enduring love of creating for young audiences. I've contributed to two feature films (with a third in production), over thirty short films, and more than twenty stage productions, across film, theater, live production, and wardrobe.",
-  "I'm a genre-hopping, formally playful artist who weaves handmade touches into intimate pieces. My training in film production, screenwriting, dance, and costume design shapes the holistic way I approach both my work and my collaborations.",
+  "I'm a Brooklyn-based storyteller trained at NYU's Tisch School of the Arts, drawn to character-driven narratives and with an enduring love of creating for young audiences. I'm a genre-hopping, formally playful artist who weaves handmade touches into intimate pieces. My cross-training across stage and screen shapes the holistic way I approach both my work and my collaborations. I've contributed to two feature films (with a third in production), over thirty short films, and more than twenty stage productions.",
 ];
 
 // Where you're based — shown as a filmic "on location" line in the title card.
