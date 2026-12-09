@@ -53,7 +53,6 @@ const notConfigured = site.formspreeId === 'YOUR_FORM_ID';
   <button type="submit" class="btn">Send message</button>
 
   <p class="form-status" role="status" aria-live="polite" hidden></p>
-  <p class="fallback">Prefer email? <a href={`mailto:${site.email}`}>{site.email}</a></p>
 </form>
 
 <style>
@@ -122,10 +121,10 @@ const notConfigured = site.formspreeId === 'YOUR_FORM_ID';
         } else {
           const j = await res.json().catch(() => null);
           const m = j?.errors?.map((x: { message: string }) => x.message).join(', ');
-          setStatus(m || 'Something went wrong sending that. Please try again, or email me directly.', 'err');
+          setStatus(m || 'Something went wrong sending that. Please try again in a moment.', 'err');
         }
       } catch {
-        setStatus('Network error — please try again, or email me directly.', 'err');
+        setStatus('Network error — please try again in a moment.', 'err');
       } finally {
         if (btn) btn.disabled = false;
       }
