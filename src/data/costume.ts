@@ -81,12 +81,13 @@ export const projects: Project[] = [
   {
     id: 'sunday-in-the-park',
     show: 'Sunday in the Park with George', company: 'Tisch New Theater', director: 'Clark Worden', role: 'Costume Consultant', year: '', kind: 'realized',
+    coverPos: '63% center',   // keep her centered in the card crop
     pieces: [
-      { final: im('sunday-in-the-park', 'look-1') },            // card cover
+      { final: im('sunday-in-the-park', 'look-5') },            // card cover (Kaylee's pick)
+      { final: im('sunday-in-the-park', 'look-1') },
       { final: im('sunday-in-the-park', 'look-2') },
       { final: im('sunday-in-the-park', 'look-3') },
       { final: im('sunday-in-the-park', 'look-4') },
-      { final: im('sunday-in-the-park', 'look-5') },
     ],
   },
 
