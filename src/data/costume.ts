@@ -77,6 +77,17 @@ export const projects: Project[] = [
     ],
   },
 
+  // ---- Sunday in the Park with George — Tisch New Theater (realized) -------
+  {
+    id: 'sunday-in-the-park',
+    show: 'Sunday in the Park with George', company: 'Tisch New Theater', director: 'Clark Worden', role: 'Costume Consultant', year: '', kind: 'realized',
+    pieces: [
+      { final: im('sunday-in-the-park', 'look-1') },            // card cover
+      { final: im('sunday-in-the-park', 'look-2') },
+      { final: im('sunday-in-the-park', 'look-3') },
+    ],
+  },
+
   // ---- Eurydice — NYU Tisch ETW (realized) ---------------------------------
   //  close-ups paired with their renderings; group shots stand alone
   {
@@ -233,13 +244,6 @@ export const projects: Project[] = [
 
 // the trailing tags — upcoming productions (each a "coming soon" teaser)
 export const upcomingList: { id: string; show: string; company?: string; director?: string; role?: string; date?: string; note?: string; blurb?: string }[] = [
-  {
-    id: 'sunday-in-the-park',
-    show: 'Sunday in the Park with George',
-    company: 'Tisch New Theater',
-    director: 'Dir. Clark Worden',
-    role: 'Costume Consultant',
-  },
   {
     id: 'vp-scifi',
     show: 'Untitled Sci-Fi Project',
