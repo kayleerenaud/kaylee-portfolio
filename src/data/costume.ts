@@ -85,6 +85,8 @@ export const projects: Project[] = [
       { final: im('sunday-in-the-park', 'look-1') },            // card cover
       { final: im('sunday-in-the-park', 'look-2') },
       { final: im('sunday-in-the-park', 'look-3') },
+      { final: im('sunday-in-the-park', 'look-4') },
+      { final: im('sunday-in-the-park', 'look-5') },
     ],
   },
 
