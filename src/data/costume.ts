@@ -114,12 +114,15 @@ export const projects: Project[] = [
     blurb: "Performed at Atlantic Theater Company's Linda Gross Theater.",
     coverPos: '45% center',   // keep him centered in the card crop
     pieces: [
-      { final: im('sunday-in-the-park', 'look-4') },            // card cover (Kaylee's pick)
-      { final: im('sunday-in-the-park', 'look-5') },
-      { final: im('sunday-in-the-park', 'look-1') },
-      { final: im('sunday-in-the-park', 'look-2') },
-      { final: im('sunday-in-the-park', 'look-3') },
-      { final: im('sunday-in-the-park', 'look-6') },
+      // grouped into plates (big photo + thumbnails) so the panel stays compact
+      { final: im('sunday-in-the-park', 'look-4'),               // card cover (Kaylee's pick)
+        photos: [im('sunday-in-the-park', 'dot-parasol'), im('sunday-in-the-park', 'look-5')] },
+      { final: im('sunday-in-the-park', 'ruffle-collar'),
+        photos: [im('sunday-in-the-park', 'look-1'), im('sunday-in-the-park', 'pair')] },
+      { final: im('sunday-in-the-park', 'ladies'),
+        photos: [im('sunday-in-the-park', 'gentlemen'), im('sunday-in-the-park', 'look-6')] },
+      { final: im('sunday-in-the-park', 'look-2'),
+        photos: [im('sunday-in-the-park', 'ensemble-parasol'), im('sunday-in-the-park', 'look-3')] },
     ],
   },
 
