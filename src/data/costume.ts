@@ -77,21 +77,6 @@ export const projects: Project[] = [
     ],
   },
 
-  // ---- Sunday in the Park with George — Tisch New Theater (realized) -------
-  {
-    id: 'sunday-in-the-park',
-    show: 'Sunday in the Park with George', company: 'Tisch New Theater', director: 'Clark Worden', role: 'Costume Consultant', year: 'Dec. 2026', kind: 'realized',
-    blurb: "Performed at Atlantic Theater Company's Linda Gross Theater.",
-    coverPos: '63% center',   // keep her centered in the card crop
-    pieces: [
-      { final: im('sunday-in-the-park', 'look-5') },            // card cover (Kaylee's pick)
-      { final: im('sunday-in-the-park', 'look-1') },
-      { final: im('sunday-in-the-park', 'look-2') },
-      { final: im('sunday-in-the-park', 'look-3') },
-      { final: im('sunday-in-the-park', 'look-4') },
-    ],
-  },
-
   // ---- Eurydice — NYU Tisch ETW (realized) ---------------------------------
   //  close-ups paired with their renderings; group shots stand alone
   {
@@ -119,6 +104,21 @@ export const projects: Project[] = [
       { name: 'Child — Elliott Moxcey', final: im('eurydice', 'child'), rendering: im('eurydice', 'r-child') },
       { final: im('eurydice', 'lord-group') },
       { name: 'Orpheus — Elliot Ingram · Eurydice — Paz Spannus', final: im('eurydice', 'orpheus-rain') },
+    ],
+  },
+
+  // ---- Sunday in the Park with George — Tisch New Theater (realized) -------
+  {
+    id: 'sunday-in-the-park',
+    show: 'Sunday in the Park with George', company: 'Tisch New Theater', director: 'Clark Worden', role: 'Costume Consultant', year: 'Dec. 2026', kind: 'realized',
+    blurb: "Performed at Atlantic Theater Company's Linda Gross Theater.",
+    coverPos: '45% center',   // keep him centered in the card crop
+    pieces: [
+      { final: im('sunday-in-the-park', 'look-4') },            // card cover (Kaylee's pick)
+      { final: im('sunday-in-the-park', 'look-5') },
+      { final: im('sunday-in-the-park', 'look-1') },
+      { final: im('sunday-in-the-park', 'look-2') },
+      { final: im('sunday-in-the-park', 'look-3') },
     ],
   },
 
