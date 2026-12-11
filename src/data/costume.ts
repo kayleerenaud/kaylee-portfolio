@@ -80,7 +80,8 @@ export const projects: Project[] = [
   // ---- Sunday in the Park with George — Tisch New Theater (realized) -------
   {
     id: 'sunday-in-the-park',
-    show: 'Sunday in the Park with George', company: 'Tisch New Theater', director: 'Clark Worden', role: 'Costume Consultant', year: '', kind: 'realized',
+    show: 'Sunday in the Park with George', company: 'Tisch New Theater', director: 'Clark Worden', role: 'Costume Consultant', year: 'Dec. 2026', kind: 'realized',
+    blurb: "Performed at Atlantic Theater Company's Linda Gross Theater.",
     coverPos: '63% center',   // keep her centered in the card crop
     pieces: [
       { final: im('sunday-in-the-park', 'look-5') },            // card cover (Kaylee's pick)
