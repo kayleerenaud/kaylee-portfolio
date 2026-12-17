@@ -6,7 +6,7 @@ import { site, pages, pageHref } from '../config/site';
 const SKETCHES: Record<string, string> = {
   about: 'star', film: 'clapper', costume: 'mannequin', writing: 'book', contact: 'heart',
 };
-// About → Film → Costume → Writing → Contact; the thread ends with an arrow into Contact
+// About → Costume → Film → Writing → Contact; the thread ends with an arrow into Contact
 const nodes = pages
   .filter((p) => p.slug !== '')
   .map((p, i) => ({ ...p, sketch: SKETCHES[p.slug] ?? 'star', side: i % 2 === 0 ? 'left' : 'right' }));

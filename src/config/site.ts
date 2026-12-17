@@ -10,10 +10,10 @@ export const site = {
   brand: 'Kaylee Renaud',
 
   // A short tagline shown on the home page + in search results.
-  tagline: 'Film · Costume · Writing',
+  tagline: 'Costume · Film · Writing',
 
   // Canonical short bio — the single reusable version (press, profiles, SEO).
-  bio: "Kaylee Renaud is a Brooklyn-based filmmaker, costume designer, and writer drawn to character-driven stories and creating for young audiences. Trained at NYU's Tisch School of the Arts, she has experience across film and theater, having contributed to over twenty stage productions, two feature films, and thirty short films. See more at kayleerenaud.com.",
+  bio: "Kaylee Renaud is a Brooklyn-based costume designer, filmmaker, and writer drawn to character-driven stories and creating for young audiences. Trained at NYU's Tisch School of the Arts, she has experience across film and theater, having contributed to over twenty stage productions, two feature films, and thirty short films. See more at kayleerenaud.com.",
 
   // Where the contact form delivers (Formspree form ID).
   formspreeId: 'xojzgpdg',
@@ -58,8 +58,8 @@ export type PageDef = {
 export const pages: PageDef[] = [
   { slug: '',        label: 'Home',    teaser: 'Start here.',           accent: '#d98a9e', tone: 196.00 },
   { slug: 'about',   label: 'About',   teaser: 'Get to know me.',         accent: '#b58ac0', tone: 220.00 },
-  { slug: 'film',    label: 'Film',    teaser: 'My moving pictures.',     accent: '#8a72c2', tone: 174.61 },
   { slug: 'costume', label: 'Costume', teaser: 'Other bodies in motion.', accent: '#c8688e', tone: 261.63 },
+  { slug: 'film',    label: 'Film',    teaser: 'My moving pictures.',     accent: '#8a72c2', tone: 174.61 },
   { slug: 'writing', label: 'Writing', teaser: 'Words and worlds collide!', accent: '#d6926e', tone: 207.65 },
   { slug: 'contact', label: 'Contact', teaser: "Let's make something.", accent: '#df8b93', tone: 246.94 },
 ];
