@@ -113,6 +113,16 @@ SKILLS = [
  ("Client Care", "Customer Service Certified · Fittings · Alterations &amp; repairs · Budget and receipt tracking"),
 ]
 
+# screen-legible sans (Figtree, same face as kayleerenaud.com) -- Kaylee, Dec 2026
+EXTRA = """
+.ttl { font-weight:650; } .rn { font-weight:650; } h2 { font-weight:700; font-size:8.6pt; }
+h1 { font-weight:600; letter-spacing:-.01em; white-space:nowrap; }
+.org, .rr, .rc, .contact, .contact a, .subtitle { color:#3d3631; }
+.org { font-size:8.4pt; } .edu { font-size:8.6pt; }
+.yr { color:#544b45; font-size:8.2pt; }
+.skill .k { font-style:normal; font-weight:650; font-size:8.4pt; }
+"""
+
 build(
     "kaylee-renaud-resume-vivienne-atelier.pdf",
     TITLE,
@@ -121,7 +131,8 @@ build(
      ("Customer Service Experience", SERVICE),
      ("Costume Training", TRAINING)],
     SKILLS,
-    fs=8.8, lh=1.05, entry_gap=".08em", h2_margin=".32em 0 .12em",
+    font="figtree", extra_css=EXTRA,
+    fs=8.6, lh=1.08, entry_gap=".08em", h2_margin=".32em 0 .12em",
     page_margin="0.34in 0.6in 0.15in",
     refs=[r for r in REFS if 'Doumanian' not in r[1]],   # keep the Chick-fil-A operator: a customer-service reference fits this job
 )
