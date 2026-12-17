@@ -20,7 +20,7 @@ TITLE = "Writer, Filmmaker"
 
 EDU_LEFT = ["<b>New York University, Tisch School of the Arts</b>",
             "BFA, Film &amp; Television, Expected May 2027",
-            "Minor Focus: Costume Design and Dance"]
+            "Concentration in Costume Design"]
 EDU_RIGHT = []
 
 # (title, role, org, year, [bullets])

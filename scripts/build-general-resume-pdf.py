@@ -21,7 +21,7 @@ TITLE = "Filmmaker, Writer, Costume Designer"
 
 EDU_LEFT = ["<b>New York University, Tisch School of the Arts</b>",
             "BFA, Film &amp; Television, Expected May 2027",
-            "Additional Focuses: Costume Design and Dance"]
+            "Concentration in Costume Design"]
 EDU_RIGHT = ["<b>Additional Study:</b>",
              "Developing the Dramatic Script · Florence, Italy",
              "Storytelling · Athens, Greece"]
@@ -97,7 +97,7 @@ SKILLS = [
  ("Creative &amp; Production", "Directing · Screenwriting · Costume Design · "
                                "Costume Construction · Technical Illustration"),
  ("Software", "Final Draft · Adobe Premiere Pro · Lightroom · Pro Tools · Procreate · "
-              "Google Workspace · Claude integration"),
+              "Google Workspace · AI Integration"),
  ("Additional", "Research &amp; script analysis · Production coordination · "
                 "Fabric dyeing &amp; distressing techniques"),
 ]

@@ -16,15 +16,15 @@ BIO = ("New York-based artist and writer drawn to character-driven stories and "
        "mixed media, with an enduring love of faith-based storytelling for young "
        "audiences. Across theater, marketing, live production, and wardrobe, she "
        "has contributed to over twenty stage productions and thirty short films. "
-       "She is pursuing a BFA in Film & Television at NYU with additional focuses "
-       "in Costume Design and Dance.")
+       "She is pursuing a BFA in Film & Television at NYU with a concentration "
+       "in Costume Design.")
 EMAIL = "kayleeerenaud@gmail.com"; PHONE = "(518) 226-9586"; LOC = "New York, NY"
 HARD = ["Photography / Videography","Procreate Illustration","Costume Design",
         "Costume Construction","Set Construction","Academic & Creative Writing",
-        "Final Draft","Premiere Pro","Lightroom","Pro Tools","Google Workspace","Claude"]
+        "Final Draft","Premiere Pro","Lightroom","Pro Tools","Google Workspace","AI Integration"]
 SOFT = ["Teachable","Creative","Organized","Adaptable","Customer-oriented"]
 EDU = [("BFA, Film & Television","New York University · Tisch School of the Arts",
-        "Additional Concentrations · Costume Design & Dance","Expected May 2027")]
+        "Concentration in Costume Design","Expected May 2027")]
 TIMELINE = [
  ("2026", [
    ("NYU Costume Shop","Costume Shop Assistant · New York, NY",
