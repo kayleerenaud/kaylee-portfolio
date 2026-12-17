@@ -109,7 +109,7 @@ SKILLS = [
  ("Costume", "Costume Design · Garment Construction · Draping &amp; pattern drafting · Technical Illustration · "
              "Fabric dyeing &amp; distressing"),
  ("Software", "Procreate · Final Draft · Adobe Premiere Pro · Lightroom · Pro Tools · "
-              "Google Workspace · Claude integration"),
+              "Google Workspace · AI Integration"),
  ("Client Care", "Customer Service Certified · Fittings · Alterations &amp; repairs · Budget and receipt tracking"),
 ]
 
